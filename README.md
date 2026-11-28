@@ -1,71 +1,60 @@
-
 # AquaGuard GeoML
 
-### A Geospatial Machine-Learning Decision-Support Research System for Non-Revenue-Water Risk Prioritization in Kenyan Water Distribution Networks
+### A Geospatial Machine-Learning Decision-Support Research Project for Non-Revenue-Water Risk Prioritization in Kenyan Water Distribution Networks
 
-<p align="center">
-  <strong>Geospatial Analytics · Machine Learning · GIS · Statistical Analysis · Model Optimization · Reproducibility</strong>
-</p>
+AquaGuard GeoML explores how geospatial data processing, spatial analysis, statistical investigation and machine-learning experimentation can be combined into a reproducible research workflow for water-distribution risk prioritization.
+
+The project investigates the analytical foundations of identifying and prioritizing potential non-revenue-water (NRW) risk areas using geospatial context and machine-learning techniques. It integrates geospatial data preparation, GIS exploration, statistical analysis, model benchmarking, hyperparameter optimization and experimental validation.
+
+> **Research limitation:** The machine-learning experiments use synthetic data. The results demonstrate an analytical and modelling workflow, not validated NRW predictions for real Kenyan water utilities. AquaGuard GeoML is a research and decision-support prototype, not an operational leak-detection or utility-management system.
 
 ---
 
 ## 1. Project Overview
 
-AquaGuard GeoML is an experimental geospatial machine-learning research project exploring how spatial data, statistical analysis, geospatial engineering, and predictive modelling can support research into non-revenue-water (NRW) risk prioritization within water distribution systems.
+Non-revenue water is an important operational challenge for water utilities. Water losses, infrastructure deterioration, leakage, measurement inaccuracies and operational inefficiencies can affect water distribution systems.
 
-Non-revenue water represents water that is produced but does not generate revenue for a water utility. NRW is a significant operational and financial concern for water service providers, particularly in environments where infrastructure management, monitoring, maintenance planning, and resource allocation are challenging.
+AquaGuard GeoML investigates a geospatial machine-learning workflow that could form part of a future risk-prioritization framework.
 
-This project investigates a data-driven analytical workflow combining geospatial data preparation, GIS-based exploration, statistical investigation, machine-learning experimentation, model evaluation, and hyperparameter optimization.
+The research combines:
 
-The project is developed as a reproducible research and portfolio engineering system rather than an operational water-utility deployment.
-
----
-
-## 2. The Problem
-
-Water utilities operate within complex environments where infrastructure management, resource allocation, monitoring, and maintenance planning require decisions informed by imperfect and heterogeneous data.
-
-Traditional approaches to prioritization may depend heavily on historical reporting, manual assessment, expert judgement, or limited analytical capacity.
-
-The research problem explored by AquaGuard GeoML is:
-
-> How can geospatial data engineering, statistical analysis, and machine-learning experimentation be combined into a reproducible analytical framework for investigating non-revenue-water risk prioritization?
-
-The project investigates the feasibility of building a structured analytical workflow that integrates:
-
-- Geospatial data preparation and inspection.
-- Data quality assessment and source auditing.
-- Spatial and statistical analysis.
-- GIS-based exploration and cartographic communication.
-- Machine-learning model benchmarking.
+- Geospatial data acquisition and auditing.
+- Data quality assessment.
+- Geospatial data preparation.
+- Spatial analysis.
+- Statistical investigation.
+- GIS and cartographic exploration.
+- Synthetic machine-learning dataset development.
+- Model benchmarking.
+- Cross-validation.
 - Hyperparameter optimization.
-- Model validation and reproducibility.
-- Analytical reporting.
+- Model-selection analysis.
+- Reproducible experimentation and automated testing.
 
-The research does not claim that the experimental models are suitable for real-world infrastructure decisions without appropriate utility-specific data, independent validation, expert review, and operational testing.
-
----
-
-## 3. Research Objectives
-
-The principal objectives are:
-
-| Objective | Description |
-|---|---|
-| Geospatial data engineering | Investigate the preparation, inspection, transformation, and organization of geospatial datasets. |
-| Data quality assessment | Evaluate data availability, completeness, structure, and suitability for analytical research. |
-| GIS integration | Use GIS workflows to inspect, explore, and communicate spatial information. |
-| Statistical analysis | Investigate data distributions, relationships, uncertainty, and analytical assumptions. |
-| Machine learning | Establish and compare multiple predictive modelling approaches. |
-| Model optimization | Investigate whether hyperparameter optimization improves model performance. |
-| Model validation | Evaluate models using structured validation and cross-validation procedures. |
-| Reproducibility | Organize experiments, code, testing, documentation, and analytical outputs into a reproducible research repository. |
+The project focuses on demonstrating the analytical methodology, engineering workflow and experimental limitations rather than claiming operational predictive capability.
 
 ---
 
-## 4. Research Workflow
+## 2. Research Objectives
 
-The project follows a progressive analytical pipeline.
+The project was designed around the following objectives:
+
+1. Investigate the availability and suitability of geospatial data relevant to Kenyan water-distribution infrastructure.
+2. Develop reproducible geospatial data preparation and quality-assessment workflows.
+3. Investigate spatial patterns and geographic relationships using Python-based spatial analysis.
+4. Explore spatial data using QGIS and cartographic techniques.
+5. Develop a synthetic dataset for controlled machine-learning experimentation.
+6. Benchmark multiple machine-learning algorithms under a consistent experimental framework.
+7. Evaluate model performance using appropriate regression metrics and validation techniques.
+8. Investigate hyperparameter optimization and comparative model performance.
+9. Identify a leading experimental model candidate based on recorded validation results.
+10. Document research limitations, reproducibility and testing.
+
+---
+
+## 3. Research Workflow
+
+The project follows a progressive analytical workflow.
 
 ```mermaid
 flowchart TD
@@ -79,699 +68,451 @@ flowchart TD
     H --> I[Model Benchmarking]
     I --> J[Cross-Validation]
     J --> K[Hyperparameter Optimization]
-    K --> L[Model Evaluation]
-    L --> M[Experiment Reports]
-    M --> N[Reproducibility and Testing]
+    K --> L[Tuned Model Evaluation]
+    L --> M[Champion Candidate Selection]
+    M --> N[Research Findings and Limitations]
+    N --> O[Reproducibility and Testing]
 ```
 
-### Workflow stages
+### Research stages
 
-| Stage | Purpose |
+| Stage | Description |
 |---|---|
-| Data discovery | Investigate available data sources and their analytical limitations. |
-| Data auditing | Examine structure, completeness, quality, and usability. |
-| Geospatial engineering | Prepare and organize spatial data for analytical workflows. |
-| Spatial analysis | Conduct spatial investigations and develop analytical spatial outputs. |
-| Statistical analysis | Examine distributions, relationships, and analytical characteristics. |
-| GIS exploration | Inspect spatial outputs, layers, and cartographic representations using QGIS. |
-| ML experimentation | Establish a controlled synthetic-data machine-learning benchmark. |
-| Optimization | Explore hyperparameter optimization using Optuna. |
-| Evaluation | Compare models using MAE, RMSE, R², cross-validation, and validation results. |
-| Reporting | Document experiment outputs, limitations, and reproducibility. |
+| Research problem | Define the NRW risk-prioritization research context. |
+| Data source audit | Investigate available geographic and infrastructure-related data sources. |
+| Data quality assessment | Assess data integrity, completeness, consistency and suitability. |
+| Geospatial data preparation | Prepare and validate spatial data for analytical use. |
+| Spatial analysis | Investigate geographic relationships and spatial patterns. |
+| Statistical investigation | Conduct statistical analyses and evaluate analytical assumptions. |
+| GIS exploration | Inspect, visualize and communicate spatial information using GIS. |
+| Synthetic ML dataset | Develop a controlled dataset for machine-learning experimentation. |
+| Model benchmarking | Compare baseline and candidate algorithms. |
+| Cross-validation | Assess model performance across validation folds. |
+| Hyperparameter optimization | Investigate parameter configurations for candidate models. |
+| Champion selection | Identify the leading candidate from the recorded validation experiments. |
+| Research interpretation | Interpret results while documenting limitations. |
+| Reproducibility | Preserve the analytical workflow, tests and research outputs. |
 
 ---
 
-## 5. Data Strategy
+## 4. Geospatial Data and GIS
 
-AquaGuard GeoML separates contextual geospatial research data from synthetic machine-learning experimental data.
+AquaGuard GeoML incorporates geospatial data processing and geographic exploration as core components of the research workflow.
 
-This distinction is important because the availability of contextual spatial data does not automatically establish the availability of reliable, appropriately labelled operational data for training a predictive model.
+### Geospatial work
 
-### 5.1 Contextual and geospatial data research
+The project explored:
 
-The project investigates publicly available geospatial and contextual data resources for analytical feasibility and GIS exploration.
-
-The research includes data-source auditing, spatial data inspection, geospatial preparation, contextual analysis, and cartographic exploration.
-
-The availability of publicly accessible datasets does not imply that they are sufficiently representative, complete, or reliable for operational prediction.
-
-### 5.2 Synthetic machine-learning data
-
-Machine-learning experiments in the model benchmarking and optimization stages use synthetic datasets.
-
-Synthetic data provides a controlled experimental environment for evaluating:
-
-- Model implementation.
-- Training and evaluation workflows.
-- Cross-validation procedures.
-- Model comparison.
-- Hyperparameter optimization.
-- Reproducibility.
-- Testing and reporting.
-
-Synthetic experimental results must not be interpreted as evidence of predictive performance on actual water distribution networks.
-
-### 5.3 Data limitations
-
-| Data consideration | Research implication |
-|---|---|
-| Limited operational labels | Real-world predictive performance cannot be established. |
-| Synthetic modelling data | ML results are experimental and illustrative. |
-| Public-data limitations | Source availability does not establish suitability for prediction. |
-| Data completeness | Missing or incomplete information can affect analytical validity. |
-| Spatial representation | Spatial outputs require appropriate contextual interpretation. |
-| External validation | Independent real-world validation remains necessary. |
-
----
-
-## 6. Geospatial Engineering and GIS
-
-Geospatial analysis is a core component of AquaGuard GeoML.
-
-The project incorporates geospatial data preparation, spatial exploration, spatial analysis, and cartographic workflows to establish a GIS-oriented analytical foundation.
-
-### Geospatial capabilities investigated
-
-- Geospatial data inspection.
+- Geographic data acquisition.
+- OpenStreetMap-based geographic context.
 - Spatial data preparation.
 - Coordinate reference system considerations.
-- Spatial dataset organization.
-- Spatial analytical workflows.
-- GIS-based visual inspection.
-- Cartographic output preparation.
-- Integration of analytical outputs with GIS workflows.
+- Geometry inspection and validation.
+- Spatial joins.
+- Geographic aggregation.
+- Spatial relationships.
+- Spatial statistical exploration.
+- GIS-based visualization.
 
-### QGIS integration
+### Python geospatial ecosystem
 
-QGIS is used as a practical geospatial analysis and visualization environment.
+The project incorporates geospatial and analytical tools including:
 
-The GIS component supports:
+- GeoPandas
+- Shapely
+- PyProj
+- OSM-related data processing tools
+- Python data-analysis libraries
 
-- Inspection of geospatial datasets.
-- Layer management.
-- Spatial visualization.
-- Cartographic exploration.
-- Review of analytical spatial outputs.
-- Preparation and inspection of GIS project files.
+### QGIS
 
-GIS serves as an analytical and visualization component of the research workflow rather than being presented as a deployed GIS application.
+QGIS was incorporated as part of the geographic exploration and cartographic workflow.
 
----
+The GIS work included geographic layer inspection, spatial visualization, contextual mapping and cartographic exploration.
 
-## 7. Statistical Analysis
+QGIS complemented the Python analytical pipeline by providing a desktop GIS environment for examining spatial outputs and communicating geographic patterns.
 
-Statistical investigation provides the analytical foundation for understanding the characteristics of the experimental data before applying machine-learning models.
+### Spatial analysis
 
-The project incorporates statistical exploration and analytical investigation to support the development and interpretation of subsequent modelling experiments.
+The spatial research included investigations involving:
 
-### Statistical research areas
+- Spatial aggregation.
+- Geographic relationships.
+- Spatial dependence.
+- Moran's I demonstrations.
+- Spatial sampling and analytical exploration.
 
-- Descriptive statistics.
-- Distribution analysis.
-- Data inspection.
-- Relationship analysis.
-- Statistical diagnostics.
-- Spatial analytical investigation.
-- Validation and sensitivity investigations.
-- Reproducibility of analytical outputs.
-
-Statistical analysis is treated as an integral part of the modelling process rather than an isolated preliminary exercise.
+The results represent research and analytical demonstrations. They do not establish the presence of actual water-loss hotspots in Kenyan utility networks.
 
 ---
 
-## 8. Machine-Learning Benchmarking
+## 5. Machine-Learning Research
 
-### Batch 18: Comparative model benchmarking
+The machine-learning component was designed to compare regression algorithms under a controlled experimental framework.
 
-Batch 18 established a broader machine-learning benchmarking workflow using a synthetic dataset.
+The models were evaluated using synthetic data to investigate predictive performance, model behaviour and comparative results.
 
-The benchmark compared multiple regression algorithms using structured data partitioning and cross-validation.
+### Experimental dataset
 
-### Models evaluated
+The reported Batch 18 benchmark used a synthetic dataset with the following characteristics:
 
-| Model | Algorithm family |
+| Property | Value |
 |---|---|
-| Linear Regression | Linear model |
-| Decision Tree | Tree-based model |
-| Random Forest | Ensemble learning |
-| Gradient Boosting | Boosting ensemble |
-| XGBoost | Gradient-boosted trees |
-| LightGBM | Gradient-boosted trees |
-| CatBoost | Gradient-boosted trees |
-| SVR | Support vector regression |
-
-### Experimental configuration
-
-| Parameter | Configuration |
-|---|---|
-| Dataset | Synthetic experimental dataset |
-| Dataset size | 2,000 observations |
-| Features | 5 |
+| Dataset size | 2,000 rows |
+| Number of columns | 5 |
 | Missing values | 0 |
-| Training partition | 70% |
-| Validation partition | 15% |
-| Test partition | 15% |
-| Training observations | 1,400 |
-| Validation observations | 300 |
-| Test observations | 300 |
-| Cross-validation | 5-fold |
-| CV scope | Training partition |
-| Model evaluation | Validation partition |
+| Dataset type | Synthetic |
+| Training partition | 1,400 observations |
+| Validation partition | 300 observations |
+| Test partition | 300 observations |
+| Split configuration | 70% / 15% / 15% |
 
-The training partition was used for model development and cross-validation. The validation partition was used for comparative evaluation. The test partition was held separately from model selection.
+The dataset was used for controlled model benchmarking and experimental evaluation.
 
-### Batch 18 validation results
-
-The following table presents the recorded validation MAE results.
-
-| Rank | Model | Validation MAE |
-|---:|---|---:|
-| 1 | Random Forest | 18.428173 |
-| 2 | CatBoost | 19.000721 |
-| 3 | LightGBM | 19.334518 |
-| 4 | XGBoost | 21.245163 |
-| 5 | Gradient Boosting | 22.133717 |
-| 6 | Decision Tree | 23.163253 |
-| 7 | SVR | 24.494891 |
-| 8 | Linear Regression | 74.276596 |
-
-### Cross-validation results
-
-| Model | Mean CV MAE |
-|---|---:|
-| Random Forest | 19.633680 |
-| CatBoost | 19.802434 |
-| LightGBM | 19.994695 |
-| XGBoost | 22.335901 |
-| Gradient Boosting | 22.244903 |
-| Decision Tree | 24.571294 |
-| SVR | 26.099219 |
-| Linear Regression | 75.743230 |
-
-### Interpretation
-
-Random Forest recorded the lowest validation MAE among the models in the Batch 18 benchmark.
-
-CatBoost and LightGBM also produced competitive results, demonstrating the importance of comparing multiple model families rather than relying on a single algorithm.
-
-The benchmarking stage established a comparative baseline for subsequent hyperparameter optimization.
-
-These results reflect performance on the synthetic experimental dataset only.
+> Synthetic data allows controlled experimentation but does not substitute for representative utility data, verified leakage records, field measurements or operational validation.
 
 ---
 
-## 9. Hyperparameter Optimization
+## 6. Model Benchmarking
 
-### Batch 19: Optuna optimization
+AquaGuard GeoML investigated multiple regression models to establish comparative performance.
 
-Batch 19 introduced systematic hyperparameter optimization using Optuna.
+The experimentation included baseline models and more advanced regression algorithms.
 
-The optimization workflow investigated whether structured hyperparameter search could improve model performance relative to default benchmark configurations.
+### Model families investigated
 
-### Models optimized
+- Dummy regression baseline.
+- Linear Regression.
+- Decision Tree.
+- Random Forest.
+- Gradient Boosting.
+- XGBoost.
+- LightGBM.
+- CatBoost.
+- Support Vector Regression.
 
-| Model | Optimization |
+The models were investigated through comparative experiments and validation.
+
+### Evaluation metrics
+
+The research used regression evaluation metrics including:
+
+| Metric | Purpose |
 |---|---|
-| Random Forest | Optuna |
-| XGBoost | Optuna |
-| LightGBM | Optuna |
-| CatBoost | Optuna |
-| SVR | Optuna |
+| MAE | Measures the average absolute prediction error. |
+| RMSE | Penalizes larger prediction errors more heavily. |
+| R² | Measures explained variance relative to a baseline. |
 
-### Optimization configuration
+Model evaluation was used to compare candidate performance and investigate the effects of different model families and parameter configurations.
 
-| Parameter | Configuration |
-|---|---|
-| Optimization framework | Optuna |
-| Objective | Minimize MAE |
-| Trials per model | 20 |
-| Models optimized | 5 |
-| Cross-validation | 3-fold |
-| Optimization data | Training partition |
-| Validation data | Separate validation partition |
-| Test data | Held out |
-| Reproducibility | Seed-controlled experimental workflow |
+---
 
-Each model was optimized independently using a cross-validation-based objective on the training partition.
+## 7. Benchmark Results
 
-The validation partition was subsequently used to compare the optimized models.
+### Batch 18 — Model Benchmarking
 
-### Optimization results
-
-| Model | Best CV MAE |
-|---|---:|
-| CatBoost | 17.878517 |
-| LightGBM | 19.214421 |
-| Random Forest | 19.289396 |
-| XGBoost | 19.938455 |
-| SVR | 20.362849 |
-
-The recorded best CV MAE values represent the best objective values obtained during the respective optimization experiments.
-
-### Tuned validation results
+The following are the recorded validation results from Batch 18.
 
 | Model | Validation MAE | Validation RMSE | Validation R² |
 |---|---:|---:|---:|
-| Random Forest | 17.663018 | 22.587217 | 0.946601 |
-| LightGBM | 17.678825 | 22.294337 | 0.947976 |
-| CatBoost | 17.993813 | 22.616104 | 0.946464 |
-| XGBoost | 18.350882 | 23.182293 | 0.943750 |
-| SVR | 18.685433 | 23.896373 | 0.940231 |
+| Random Forest | 18.428173 | 23.351515 | 0.942926 |
+| CatBoost | 19.0007 | — | 0.9399 |
+| LightGBM | 19.3345 | — | 0.9393 |
+| XGBoost | 21.2452 | — | 0.9252 |
+| Gradient Boosting | 22.1337 | — | 0.9186 |
+| Decision Tree | 23.1633 | — | 0.9109 |
 
-### Tuned model comparison
+Random Forest achieved the lowest recorded validation MAE in the reported Batch 18 comparison.
 
-Random Forest and LightGBM produced closely comparable validation performance.
+### Batch 19 — Tuned Model Results
 
-| Metric | Random Forest | LightGBM |
-|---|---:|---:|
-| MAE | 17.663018 | 17.678825 |
-| RMSE | 22.587217 | 22.294337 |
-| R² | 0.946601 | 0.947976 |
+The following are the recorded tuned validation results from Batch 19.
 
-Random Forest recorded a slightly lower validation MAE, while LightGBM recorded a slightly lower validation RMSE and a slightly higher validation R².
+| Model | Tuned Validation MAE |
+|---|---:|
+| Random Forest | 17.663018 |
+| LightGBM | 17.678825 |
+| CatBoost | 17.9938 |
+| XGBoost | 18.3509 |
+| SVR | 18.6854 |
 
-The difference between these models is small. The experiment does not establish a decisive overall winner.
+Random Forest achieved the lowest reported validation MAE among the recorded Batch 19 candidates.
 
----
+LightGBM produced a very similar validation result.
 
-## 10. Default versus Tuned Models
-
-The Batch 19 experiments compared the recorded default benchmark models against the optimized models.
-
-### MAE comparison
-
-| Model | Default MAE | Tuned MAE | MAE Improvement | Improvement (%) |
-|---|---:|---:|---:|---:|
-| Random Forest | 18.428173 | 17.663018 | 0.765155 | 4.15% |
-| CatBoost | 19.000721 | 17.993813 | 1.006908 | 5.30% |
-| LightGBM | 19.334518 | 17.678825 | 1.655692 | 8.56% |
-| XGBoost | 21.245163 | 18.350882 | 2.894281 | 13.62% |
-| SVR | 24.494891 | 18.685433 | 5.809458 | 23.72% |
-
-### Findings
-
-- Hyperparameter optimization improved the recorded validation MAE across the five optimized models.
-- SVR recorded the largest relative improvement in validation MAE.
-- XGBoost also recorded a substantial relative improvement.
-- Random Forest and LightGBM remained closely competitive after optimization.
-- Optimization results should be interpreted within the experimental setup and synthetic-data limitations.
-
-The improvement percentages compare the recorded default and tuned validation MAE values.
-
-They are not evidence of equivalent improvements on operational water utility data.
+The difference between the two leading candidates was small, so the result should be interpreted as a comparative experimental outcome rather than evidence of a practically significant superiority.
 
 ---
 
-## 11. Model Evaluation and Validation
+## 8. Hyperparameter Optimization
 
-AquaGuard GeoML incorporates structured evaluation practices intended to reduce methodological errors during experimentation.
+Hyperparameter optimization was incorporated to investigate whether model performance could be improved through systematic parameter search.
 
-### Evaluation practices
+The research used Optuna for hyperparameter optimization.
 
-| Practice | Purpose |
-|---|---|
-| Training-validation-test separation | Maintain distinct evaluation roles for data partitions. |
-| Training-only cross-validation | Evaluate model performance during development. |
-| Validation-based comparison | Compare model configurations. |
-| MAE | Measure average absolute prediction error. |
-| RMSE | Evaluate error magnitude while penalizing larger errors. |
-| R² | Examine model explanatory performance relative to a baseline. |
-| Hyperparameter optimization | Investigate model configuration improvements. |
-| Reproducibility | Maintain repeatable experimental procedures. |
-| Automated tests | Validate code behavior and research components. |
+The reported optimization experiments included:
 
-### Metrics
+- Optuna-based search.
+- Model-specific parameter optimization.
+- Cross-validation.
+- Comparative evaluation of tuned models.
 
-**Mean Absolute Error (MAE)**
+The optimization results were used to investigate performance changes across candidate algorithms.
 
-MAE measures the average absolute difference between predictions and actual values.
-
-\[
-MAE=\frac{1}{n}\sum_{i=1}^{n}|y_i-\hat{y}_i|
-\]
-
-**Root Mean Squared Error (RMSE)**
-
-RMSE penalizes larger prediction errors more strongly than MAE.
-
-\[
-RMSE=\sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^2}
-\]
-
-**Coefficient of Determination (R²)**
-
-R² evaluates how model predictions compare with the variability of the target values under the evaluation dataset.
-
-\[
-R^2=1-\frac{\sum_{i=1}^{n}(y_i-\hat{y}_i)^2}
-{\sum_{i=1}^{n}(y_i-\bar{y})^2}
-\]
-
-The interpretation of these metrics depends on the dataset, experimental design, and evaluation context.
+Hyperparameter optimization was treated as an experimental process rather than a guarantee of generalization.
 
 ---
 
-## 12. Reproducibility and Software Quality
+## 9. Experimental Champion Model
 
-Reproducibility is a central engineering objective of AquaGuard GeoML.
+Based on the recorded Batch 19 validation results, Random Forest was identified as the leading experimental candidate.
 
-The repository incorporates structured code organization, automated testing, experiment documentation, and controlled machine-learning workflows.
+| Model | Validation MAE | Selection outcome |
+|---|---:|---|
+| Random Forest | 17.663018 | Leading recorded candidate |
+| LightGBM | 17.678825 | Close alternative |
+| CatBoost | 17.9938 | Candidate |
+| XGBoost | 18.3509 | Candidate |
+| SVR | 18.6854 | Candidate |
 
-### Engineering practices
+### Model-selection rationale
 
-- Modular Python source code.
-- Organized analytical scripts.
-- Structured research documentation.
-- Automated test coverage.
-- Controlled data partitions.
-- Reproducible experimental procedures.
-- Hyperparameter optimization records.
-- Model evaluation outputs.
-- GIS project organization.
-- Version control using Git.
-- Python dependency management using `uv`.
+Random Forest was selected as the leading candidate because it achieved the lowest recorded validation MAE in the reported tuned-model comparison.
 
-### Automated testing
+However:
 
-The project maintains automated tests across its research and analytical components.
+- LightGBM was very close in validation performance.
+- The results are based on synthetic data.
+- The reported ranking does not establish real-world predictive superiority.
+- No operational utility validation is claimed.
+- The final model should not be treated as an operational NRW prediction model.
 
-At the Batch 19 checkpoint:
-
-| Test milestone | Recorded result |
-|---|---|
-| Batch 19 tuning tests | 5 passed |
-| Full project test suite | 140 passed |
-| Full test-suite execution time | 5.72 seconds |
-
-These are historical results recorded at the Batch 19 checkpoint and are not a claim that the current repository has been tested after every subsequent modification.
+The champion designation refers to the leading experimental validation candidate, not a deployed or field-validated model.
 
 ---
 
-## 13. Technology Stack
+## 10. Statistical Investigation and Validation
 
-| Technology | Application |
-|---|---|
-| Python | Core analytical and research development |
-| NumPy | Numerical computation |
-| pandas | Data manipulation |
-| Polars | Data processing |
-| GeoPandas | Geospatial data analysis |
-| Shapely | Geometry processing |
-| PyProj | Coordinate reference system and projection support |
-| Fiona | Geospatial data access |
-| Pyogrio | Geospatial data I/O |
-| QGIS | GIS exploration and cartography |
-| Matplotlib | Analytical visualization |
-| Seaborn | Statistical visualization |
-| Scikit-learn | Machine-learning experimentation |
-| XGBoost | Gradient boosting |
-| LightGBM | Gradient boosting |
-| CatBoost | Gradient boosting |
-| Optuna | Hyperparameter optimization |
-| SciPy | Scientific and statistical computation |
-| Statsmodels | Statistical analysis |
-| PyArrow | Columnar data processing |
-| SQLAlchemy | Database integration |
-| PostgreSQL ecosystem | Database research and integration |
-| PyYAML | Configuration management |
-| pytest | Automated testing |
-| uv | Python dependency and environment management |
-| Git | Version control |
+AquaGuard GeoML incorporated statistical investigation and validation techniques to strengthen the analytical process.
+
+The research included investigations involving:
+
+- Statistical exploration.
+- Comparative evaluation.
+- Validation workflows.
+- Sensitivity analysis.
+- Bootstrap uncertainty investigation.
+- Reproducibility checks.
+- Integrity checks.
+- Model-performance analysis.
+
+These techniques were used to investigate the stability and interpretation of experimental findings.
+
+The statistical and validation work supports research reproducibility but does not establish operational model reliability.
 
 ---
 
-## 14. Project Structure
+## 11. Data Quality and Engineering
 
-The repository is organized into research, analytical, machine-learning, GIS, testing, and documentation components.
+Data quality and analytical integrity were incorporated into the geospatial and machine-learning workflow.
+
+The project explored data preparation and quality-assessment practices involving:
+
+- Data integrity.
+- Data validation.
+- Geospatial data preparation.
+- Geometry validation.
+- Analytical consistency.
+- Reproducibility.
+- Testing.
+
+The objective was to create a structured research workflow in which analytical outputs could be evaluated and reproduced.
+
+---
+
+## 12. Reproducibility and Testing
+
+AquaGuard GeoML incorporates automated testing and reproducible project practices.
+
+Testing was used to validate research components, analytical functionality and project integrity.
+
+### Public repository test status
+
+The curated public repository currently reports:
 
 ```text
-aquaguard-geoml/
-│
-├── configs/
-│   └── ml/
-│       └── tuning/
-│
-├── docs/
-│   ├── architecture/
-│   ├── data/
-│   ├── ml/
-│   │   ├── batch_18/
-│   │   └── batch_19/
-│   ├── research_design/
-│   └── research/
-│
-├── projects/
-│   └── gis/
-│
-├── reports/
-│   ├── cartography/
-│   ├── evaluation/
-│   ├── gis/
-│   ├── ml/
-│   │   ├── batch_18/
-│   │   └── batch_19/
-│   ├── spatial_analysis/
-│   ├── statistics/
-│   └── validation/
-│
-├── scripts/
-│   ├── cartography/
-│   ├── ml/
-│   │   ├── benchmark/
-│   │   └── tuning/
-│   ├── spatial_analysis/
-│   └── statistics/
-│
-├── src/
-│   └── aquaguard/
-│       ├── ml/
-│       │   └── tuning/
-│       └── research_design/
-│
-├── tests/
-│   ├── geospatial/
-│   ├── ml/
-│   │   └── tuning/
-│   ├── spatial_analysis/
-│   └── statistics/
-│
-├── README.md
-├── pyproject.toml
-├── uv.lock
-└── .gitignore
+18 passed
 ```
 
-The structure represents the principal organizational components of the research repository. Some directories and files may change as development progresses.
+The test suite was independently executed in the public repository copy.
+
+The reported result is:
+
+**18 tests passed.**
+
+Testing provides evidence of code-level correctness for the tested components. It does not establish the accuracy of operational water-network predictions.
+
+### Reproducibility practices
+
+The project incorporates:
+
+- Structured project organization.
+- Python dependency management.
+- Automated tests.
+- Research documentation.
+- Controlled experimentation.
+- Recorded model comparisons.
+- Reproducible analytical workflows.
 
 ---
 
-## 15. Installation
+## 13. Technologies
 
-### Requirements
+### Programming and analytical tools
 
-- Linux, macOS, or Windows with an appropriate Python environment.
-- Python 3.12 or a compatible supported version.
-- Git.
-- uv.
-- QGIS for GIS-based inspection and cartographic workflows.
+- Python
+- NumPy
+- pandas
+- GeoPandas
+- Scikit-learn
 
-### Clone the repository
+### Machine learning
 
-```bash
-git clone <repository-url>
-cd aquaguard-geoml
-```
+- Scikit-learn
+- XGBoost
+- LightGBM
+- CatBoost
+- Optuna
 
-### Install uv
+### Geospatial
 
-If `uv` is not already installed, follow the official installation instructions:
+- GeoPandas
+- Shapely
+- PyProj
+- QGIS
+- OpenStreetMap-related data processing
 
-https://docs.astral.sh/uv/
+### Testing and reproducibility
 
-### Install project dependencies
-
-```bash
-uv sync
-```
-
-### Activate the environment
-
-```bash
-source .venv/bin/activate
-```
-
-The project can also be executed through `uv run` without manually activating the environment.
+- pytest
+- uv
+- Git
 
 ---
 
-## 16. Running the Experiments
+## 14. Research Limitations
 
-Experiment scripts are organized by research stage.
-
-The scripts below represent the documented Batch 19 workflow.
-
-### Optimize models
-
-```bash
-uv run python scripts/ml/tuning/01_optimize_models.py
-```
-
-### Evaluate tuned models
-
-```bash
-uv run python scripts/ml/tuning/02_evaluate_tuned_models.py
-```
-
-### Compare default and tuned configurations
-
-```bash
-uv run python scripts/ml/tuning/03_compare_default_vs_tuned.py
-```
-
-### Generate optimization diagnostics
-
-```bash
-uv run python scripts/ml/tuning/04_optuna_diagnostics.py
-```
-
-The experiment outputs are generated within the corresponding analytical output directories.
-
-Execution of these scripts depends on the availability of their required input datasets and configurations.
-
----
-
-## 17. Running Tests
-
-Run the full test suite:
-
-```bash
-uv run pytest
-```
-
-Run tests with detailed output:
-
-```bash
-uv run pytest -v
-```
-
-Run the tuning tests specifically:
-
-```bash
-uv run pytest tests/ml/tuning -v
-```
-
-Automated tests support the validation of project functionality and help detect regressions during development.
-
----
-
-## 18. Research Limitations
-
-AquaGuard GeoML is an experimental research and engineering project.
+AquaGuard GeoML is a geospatial machine-learning research project.
 
 The following limitations apply:
 
-| Limitation | Description |
-|---|---|
-| Synthetic ML data | The benchmark results do not establish real-world predictive accuracy. |
-| Operational data | Utility-specific operational datasets are not established as the basis of the benchmark. |
-| External validation | Independent validation on appropriate real-world datasets remains necessary. |
-| Model generalization | Performance may differ substantially across datasets and environments. |
-| Data quality | Data completeness, reliability, and consistency can influence analytical results. |
-| Spatial limitations | Spatial analytical outputs require appropriate context and interpretation. |
-| Model selection | Model rankings may vary with dataset characteristics and experimental conditions. |
-| Hyperparameter search | A limited number of trials does not guarantee globally optimal configurations. |
-| Deployment | The project is not a deployed operational decision-support system. |
-| Decision-making | Model outputs alone should not be used to make operational infrastructure decisions. |
+### Synthetic machine-learning data
 
-The synthetic experimental framework is intended to investigate analytical and engineering methodologies.
+The reported model results were generated using synthetic data.
 
-Future research would require appropriately governed operational data, independently designed validation, domain expertise, and carefully evaluated decision-support requirements.
+The models have not been demonstrated to predict actual NRW losses, leakage locations or water-network failure rates in operational Kenyan water-distribution networks.
 
----
+### Operational data availability
 
-## 19. Responsible Research
+The research did not establish access to a verified operational water-utility dataset containing representative network attributes and confirmed NRW or leakage outcomes.
 
-AquaGuard GeoML is intended to support responsible analytical research.
+### Model generalization
 
-The project does not claim to identify real-world infrastructure vulnerabilities, predict operational failures, or provide utility-specific maintenance decisions.
+The reported model performance cannot be assumed to generalize to real water distribution networks.
 
-Research outputs should be interpreted within their stated limitations.
+### Operational deployment
 
-Responsible future development would require:
+AquaGuard GeoML has not been demonstrated as a deployed operational water-utility system.
 
-- Appropriate data governance.
-- Validated operational datasets.
-- Domain expert participation.
-- Independent model evaluation.
-- Appropriate spatial-data handling.
-- Assessment of uncertainty.
-- Evaluation of decision-support risks.
-- Transparent reporting.
+### Field validation
+
+No field-validated leakage prediction or maintenance-prioritization outcome is claimed.
+
+### Decision-support interpretation
+
+The project explores analytical methods that could contribute to future decision-support research. The results should not be used to make real operational water-network maintenance decisions.
 
 ---
 
-## 20. Future Research Directions
+## 15. Future Research Directions
 
-Potential research directions include:
+Potential future research directions include:
 
-- Improved data quality assessment.
-- Further geospatial analytical methods.
-- Advanced statistical investigation.
-- Expanded model comparison.
-- Additional hyperparameter optimization.
-- Evaluation of uncertainty estimation methods.
-- Improved experimental reproducibility.
-- Responsible evaluation of decision-support methodologies.
-- Integration of additional appropriate public datasets.
-- Further GIS and cartographic development.
+- Access to verified utility operational data.
+- Integration of confirmed water-loss observations.
+- Field validation.
+- Utility-specific feature engineering.
+- Geographic model validation.
+- Temporal validation.
+- Model interpretability.
+- Decision-support evaluation.
+- Operational pipeline monitoring.
+- Deployment and inference architecture.
 
-These directions represent potential research extensions and are not claims of completed functionality.
-
----
-
-## 21. Project Status
-
-| Research component | Status |
-|---|---|
-| Research design | Developed |
-| Data-source investigation | Conducted |
-| Data auditing | Conducted |
-| Geospatial data preparation | Developed |
-| Spatial analytical research | Conducted |
-| GIS exploration | Conducted |
-| Statistical investigation | Conducted |
-| Synthetic ML benchmarking | Completed for recorded experiments |
-| Comparative model evaluation | Completed for recorded experiments |
-| Cross-validation | Conducted |
-| Optuna optimization | Completed for recorded experiments |
-| Tuned model evaluation | Completed for recorded experiments |
-| Default-versus-tuned analysis | Completed for recorded experiments |
-| Automated testing | Established |
-| Reproducibility documentation | Under development |
-| Real-world operational validation | Not established |
-| Operational deployment | Not implemented |
+These are potential extensions and are not claimed as completed functionality.
 
 ---
 
-## 22. Conclusion
+## 16. Project Structure
 
-AquaGuard GeoML explores the intersection of geospatial engineering, statistical analysis, machine learning, GIS, and reproducible experimentation within the context of non-revenue-water research.
+The repository contains the curated research source, testing, documentation and selected research outputs.
 
-The project progresses beyond a single predictive model by developing a structured analytical workflow that includes geospatial preparation, GIS exploration, statistical investigation, comparative machine-learning benchmarking, cross-validation, hyperparameter optimization, evaluation, testing, and documentation.
+The public repository excludes local virtual environments and private or operational datasets.
 
-The experimental results demonstrate the implementation and comparison of multiple machine-learning approaches within a controlled synthetic-data environment.
+The research project is organized around its analytical, geospatial, machine-learning, testing and documentation components.
 
-The project's principal contribution at this stage is the development of an organized, reproducible analytical research framework rather than the demonstration of operational predictive capability.
-
----
-
-## License
-
-License information is to be established.
+Refer to the repository contents for the actual source, test and report files.
 
 ---
 
-<p align="center">
-  <strong>AquaGuard GeoML</strong><br>
-  Geospatial Analytics · Machine Learning · Reproducible Research
-</p>
+## 17. Running the Tests
+
+The project uses `uv` for Python environment and dependency management.
+
+To run the test suite:
+
+```bash
+uv run pytest --tb=short -q
+```
+
+The public repository's recorded test result is:
+
+```text
+18 passed
+```
+
+---
+
+## 18. Research Conclusion
+
+AquaGuard GeoML demonstrates a reproducible geospatial and machine-learning research workflow for investigating non-revenue-water risk-prioritization concepts.
+
+The project combines geospatial data preparation, spatial analysis, GIS exploration, statistical investigation, synthetic machine-learning experimentation, model benchmarking, hyperparameter optimization and testing.
+
+The recorded experiments identified Random Forest as the leading tuned validation candidate based on the reported validation MAE, with LightGBM performing very similarly.
+
+The research demonstrates how geospatial analysis and machine-learning experimentation can be structured into a reproducible analytical workflow.
+
+It does not claim operational NRW prediction, real-world leakage detection or validated maintenance recommendations.
+
+The project concludes as a research and engineering portfolio demonstration, with its experimental findings and limitations documented.
+
+---
+
+## Disclaimer
+
+AquaGuard GeoML is an educational and research-oriented geospatial machine-learning project.
+
+The machine-learning experiments use synthetic data. The reported results are experimental and must not be interpreted as validated predictions of NRW, water leakage, infrastructure failure or utility operational performance.
+
+No operational water-utility deployment or field validation is claimed.
+
+---
+
+## Author
+
+**Wickliff Orina**
+
+Geospatial Machine Learning | Python | Data Analytics | GIS | Machine Learning
+
+GitHub: [Wickliffo](https://github.com/Wickliffo)
