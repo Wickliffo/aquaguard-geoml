@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+
+# Generated model training logs
+catboost_info/
+
+# Local datasets and model artifacts
+data/
+models/
+
+# Local GIS projects
+*.qgz
+*.qgs

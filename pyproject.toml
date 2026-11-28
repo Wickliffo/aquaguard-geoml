@@ -1,0 +1,44 @@
+[build-system]
+requires = ["uv_build>=0.6.0,<0.7.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "src"
+module-name = "aquaguard"
+
+[project]
+name = "aquaguard-geoml"
+version = "0.1.0"
+description = "Geospatial Water Distribution Loss Intelligence and Infrastructure Risk Prioritization Engine"
+requires-python = ">=3.12"
+dependencies = [
+    "catboost>=1.2.10",
+    "fiona>=1.10.1",
+    "geopandas>=1.2.0",
+    "ipykernel>=7.4.0",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "pandas>=3.1.1",
+    "polars>=2.2.0",
+    "psutil>=7.2.2",
+    "psycopg[binary]>=3.3.9",
+    "pyarrow>=26.0.1",
+    "pyogrio>=0.13.0",
+    "pyproj>=3.8.0",
+    "pyyaml>=6.0.4",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "shapely>=2.2.0",
+    "sqlalchemy>=2.1.9",
+    "statsmodels>=0.15.0",
+    "tabulate>=0.10.0",
+    "xgboost>=3.4.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

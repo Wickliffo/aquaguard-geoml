@@ -1,0 +1,6 @@
+model,best_cv_mae,best_parameters,trials_completed
+CatBoost,17.87851656270376,"{'iterations': 191, 'learning_rate': 0.0838375512850209, 'depth': 4, 'l2_leaf_reg': 5.628109945722504}",20
+LightGBM,19.21442140864997,"{'n_estimators': 279, 'learning_rate': 0.03901864847197623, 'max_depth': 8, 'num_leaves': 15, 'min_child_samples': 10}",20
+RandomForest,19.28939649803949,"{'n_estimators': 191, 'max_depth': 13, 'min_samples_leaf': 2, 'max_features': 0.7571172192068059}",20
+XGBoost,19.938454582651765,"{'n_estimators': 211, 'max_depth': 3, 'learning_rate': 0.10690146152232921, 'subsample': 0.6484200150041701, 'colsample_bytree': 0.9927120959657869, 'reg_lambda': 8.071231250169578}",20
+SVR,20.36284856554894,"{'C': 57.42519876176314, 'epsilon': 0.06735393346890586, 'gamma': 0.11389206410769627}",20
